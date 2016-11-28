@@ -4,7 +4,7 @@ Welcome to the LinearAlgebraGit wiki!
 >The [Singular Value Decomposition] SVD can be regarded as a modern, computationally powerful replacement for the RREF. (Cleve Moler, MathWorks, 2006)
 
 The Singular Value Decomposition (SVD) is sometimes called the _jewel in the crown_ of linear algebra.
-Traditionally the SVDis introduced and explored at the end of several linear algebra courses.
+Traditionally the SVD is introduced and explored at the end of several linear algebra courses.
 Question: Why were students required to wait until the end of the course, if at all, to be introduced to beauty and power of this jewel?
 Answer: limitations of hand calculation.
 
