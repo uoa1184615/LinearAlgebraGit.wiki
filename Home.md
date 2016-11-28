@@ -8,7 +8,7 @@ Traditionally the SVDis introduced and explored at the end of several linear alg
 Question: Why were students required to wait until the end of the course, if at all, to be introduced to beauty and power of this jewel?
 Answer: limitations of hand calculation.
 
-This book establishes a new route through linear algebra, one that reaches the \svd\ jewel in linear algebra's crown very early.
+This book establishes a new route through linear algebra, one that reaches the SVD jewel in linear algebra's crown very early.
 Thereafter its beautiful power both explores many modern applications and also develops traditional linear algebra concepts, theory, and methods.
 No rigour is lost in this new route: indeed, this book demonstrates that most theory is better proved with an SVD rather than with the traditional RREF.
 This new route through linear algebra becomes available by the ready availability of ubiquitous computing in the 21st century.
